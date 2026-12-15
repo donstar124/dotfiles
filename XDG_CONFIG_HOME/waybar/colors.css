@@ -1,0 +1,10 @@
+@define-color background rgba(23, 20, 18, 0.50);
+@define-color background-solid #171412;
+@define-color surface-hover #302722;
+@define-color foreground #eee9e5;
+@define-color muted #a99e97;
+@define-color border rgba(229, 101, 50, 0.28);
+@define-color accent #e56532;
+@define-color accent-strong #f07845;
+@define-color warning #d6a34a;
+@define-color critical #e06470;

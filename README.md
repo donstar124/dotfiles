@@ -1,0 +1,134 @@
+# Hyprland Configuration
+
+My Hyprland Configuration.
+
+## Layout
+
+- `ROOT_FS/` maps to the filesystem root `/`.
+- `XDG_CONFIG_HOME/` maps to `${XDG_CONFIG_HOME:-$HOME/.config}`.
+- `XDG_CONFIG_HOME/hypr/lua/` contains split Hyprland Lua configuration modules.
+
+## Packages
+
+These are the required packages to install.
+
+### Basic Components
+
+These are some essential basic non-graphical software.
+
+**Graphics**
+- mesa
+- vulkan-icd-loader
+- vulkan-tools
+
+AMD:
+- vulkan-radeon
+- libva-mesa-driver
+- mesa-vdpau
+
+Intel:
+- vulkan-intel
+- intel-media-driver
+
+**Network**
+- networkmanager
+
+**Bluetooth**
+- bluez
+- bluez-utils
+
+**Audio & Screen**
+- pipewire
+- pipewire-jack
+- pipewire-alsa
+- pipewire-pulse
+- wireplumber
+
+**Desktop Portal**
+- xdg-desktop-portal
+- xdg-desktop-portal-hyprland
+- xdg-desktop-portal-gtk
+- xdg-user-dirs
+
+**Clipboard**
+- wl-clipboard
+
+**Screenshot & Image Viewer**
+- grimblast
+- swayimg
+
+Grimblast also uses `hyprpicker`, `wl-clipboard`, and `libnotify`, which are listed elsewhere in this section.
+
+**Fonts**
+- noto-fonts
+- noto-fonts-cjk
+- noto-fonts-emoji
+- noto-fonts-extra
+- ttf-sarasa-gothic
+- ttf-jetbrains-mono
+- ttf-nerd-fonts-symbols
+- ttf-nerd-fonts-symbols-mono
+
+**Session & Login Manager**
+- uwsm
+- greetd
+- greetd-regreet
+
+### Desktop Components
+
+These are some graphical tools on the desktop.
+
+**Hyprland Components**
+- hyprland
+- hyprpolkitagent
+- hyprpaper
+- hyprpicker
+- hyprshutdown
+
+**Input Method**
+- fcitx5-im
+- fcitx5-chinese-addons
+- fcitx5-material-color
+
+**Waybar and its Dependent Components**
+- waybar
+- cliphist
+- wofi
+- playerctl
+- brightnessctl
+- libnotify
+- pavucontrol
+- network-manager-applet
+- blueman
+
+**Notification Tool**
+- mako
+
+**Library**
+- nwg-look
+- qt5-wayland
+- qt6-wayland
+- qt5ct
+- qt6ct
+- kvantum
+- kvantum-qt5
+
+**File Manager**
+- thunar
+- gvfs
+- gvfs-smb
+- gvfs-mtp
+- tumbler
+- ffmpegthumbnailer
+- file-roller
+- thunar-archive-plugin
+- thunar-media-tags-plugin
+
+**Terminal**
+- kitty (default)
+- alacritty (optional)
+
+**Theme**
+- papirus-icon-theme
+- kvantum-theme-materia
+- materia-gtk-theme

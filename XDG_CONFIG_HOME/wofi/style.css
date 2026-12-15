@@ -1,0 +1,57 @@
+* {
+  font-family: "JetBrains Mono", "HarmonyOS Sans", "HarmonyOS Sans SC", "Noto Sans CJK SC", "Noto Sans", sans-serif;
+  font-size: 13px;
+}
+
+window {
+  background-color: rgba(23, 20, 18, 0.92);
+  border: 1px solid rgba(229, 101, 50, 0.28);
+  border-radius: 8px;
+  color: #eee9e5;
+}
+
+#outer-box {
+  padding: 10px;
+}
+
+#input {
+  min-height: 34px;
+  margin: 0 0 8px;
+  padding: 0 10px;
+  background-color: #201b18;
+  border: 1px solid rgba(229, 101, 50, 0.28);
+  border-radius: 6px;
+  color: #eee9e5;
+}
+
+#input:focus {
+  border-color: #e56532;
+}
+
+#scroll {
+  margin: 0;
+}
+
+#inner-box {
+  margin: 0;
+}
+
+#entry {
+  min-height: 30px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #eee9e5;
+}
+
+#entry:selected {
+  background-color: #d94f1e;
+  color: #fff8f4;
+}
+
+#text {
+  color: inherit;
+}
+
+#img {
+  margin-right: 8px;
+}

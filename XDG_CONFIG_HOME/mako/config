@@ -1,0 +1,7 @@
+font=JetBrains Mono 11
+default-timeout=10000
+border-radius=10
+background-color=#171412E8
+text-color=#eee9e5
+border-color=#e56532
+progress-color=over #d94f1e
